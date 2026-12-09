@@ -1,0 +1,7 @@
+node_modules/
+.tmp/
+
+# Local resource declarations are machine-specific by definition. This repository
+# opts into keeping them out of version control; that decision belongs to the user,
+# not to the tooling (spec "非目标: 忽略配置").
+machines/

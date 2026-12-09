@@ -1,0 +1,6 @@
+packages:
+  - packages/*
+
+# @deepseek-ai/* packages are provided by the running DeepSeek Harness host.
+# Installing a second copy would give linked adapters a different instance.
+autoInstallPeers: false

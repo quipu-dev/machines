@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "本机资源",
+    "description": "把 machines/*/RESOURCE.md 的摘要注入每个新会话；模型只在需要某个资源时展开对应声明全文。"
+  }
+}

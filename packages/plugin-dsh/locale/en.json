@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local resources",
+    "description": "Injects the machines summary (one line per machines/*/RESOURCE.md) into each new session; the model reads a declaration in full only when it needs that resource."
+  }
+}

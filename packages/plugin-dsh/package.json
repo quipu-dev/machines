@@ -1,0 +1,36 @@
+{
+  "name": "@machines/plugin-dsh",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness adapter: inject the machines summary into the session context",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": "^0.2.1-rc.2 || ^0.2.2-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@machines/core": "workspace:*"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "^0.2.1-rc.2 || ^0.2.2-rc.2"
+  }
+}

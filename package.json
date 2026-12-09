@@ -1,0 +1,16 @@
+{
+  "name": "machines",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Local resource declarations: one directory name, one file name, one field",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@11.28.5",
+  "engines": {
+    "node": ">=24.9.0"
+  },
+  "scripts": {
+    "test": "pnpm -r --if-present test",
+    "check": "pnpm -r --if-present check"
+  }
+}
